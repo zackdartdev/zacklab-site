@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato — ZackLab</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Geist:wght@300;400;500;600&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('zl-visited'))document.documentElement.classList.add('seen')}catch(e){}</script>
+</head>
+<body data-page="contato">
+<div class="melt" id="melt" aria-hidden="true"></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader__inner"><img class="loader__logo" src="assets/logo.svg" alt=""><div class="loader__count">0</div><div class="loader__bar"><i></i></div><div class="loader__note">Aquecendo o núcleo</div></div></div>
+
+<main>
+  <section class="page-hero">
+    <div class="page-hero__kanji kj-seal" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="kicker" data-reveal="up">Contato</span>
+      <h1 class="display" data-reveal="split">Conte o gargalo</h1>
+      <p class="lead" data-reveal="up">Respondo em até um dia útil. A primeira conversa é um diagnóstico de 30 minutos, sem compromisso.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem">
+    <div class="wrap contact">
+      <form class="form" id="contact-form" data-reveal="stagger">
+        <div class="field"><label for="nome">Seu nome</label><input id="nome" name="nome" required autocomplete="name"></div>
+        <div class="field"><label for="empresa">Empresa (opcional)</label><input id="empresa" name="empresa" autocomplete="organization"></div>
+        <div class="field"><label for="assunto">O que você precisa</label>
+          <select id="assunto" name="assunto"><option>Diagnóstico da operação</option><option>IA local e agentes</option><option>Automação de processos</option><option>ERP e BI</option><option>Site ou produto digital</option><option>Acesso antecipado ao Gotham OS</option></select></div>
+        <div class="field"><label for="msg">Onde dói hoje</label><textarea id="msg" name="msg" required placeholder="Ex.: fechamos o caixa em três planilhas diferentes e sempre bate errado"></textarea></div>
+        <div><button class="btn btn--solid" type="submit"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Enviar pelo WhatsApp</button></div>
+      </form>
+      <div class="channels" data-reveal="stagger">
+        <a class="channel" href="https://wa.me/5521990315582" target="_blank" rel="noopener"><div><span>WhatsApp</span><b>+55 21 99031-5582</b></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="channel" href="https://www.instagram.com/analyst.zack/" target="_blank" rel="noopener"><div><span>Instagram</span><b>@analyst.zack</b></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="channel" href="https://github.com/zackdartdev" target="_blank" rel="noopener"><div><span>GitHub</span><b>zackdartdev</b></div><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <div class="channel"><div><span>Atendimento</span><b>100% remoto · 6 países</b></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

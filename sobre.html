@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre nós — ZackLab</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Geist:wght@300;400;500;600&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('zl-visited'))document.documentElement.classList.add('seen')}catch(e){}</script>
+</head>
+<body data-page="sobre">
+<div class="melt" id="melt" aria-hidden="true"></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader__inner"><img class="loader__logo" src="assets/logo.svg" alt=""><div class="loader__count">0</div><div class="loader__bar"><i></i></div><div class="loader__note">Aquecendo o núcleo</div></div></div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="kicker" data-reveal="up">Sobre nós</span>
+      <h1 class="display" data-reveal="split">Tecnologia com visão de negócio</h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem">
+    <div class="wrap about">
+      <figure class="photo" data-reveal="up">
+        <img src="assets/isaac-548.webp"
+             srcset="assets/isaac-420.webp 420w, assets/isaac-548.webp 548w, assets/isaac-820.webp 820w, assets/isaac-1096.webp 1096w"
+             sizes="(max-width: 900px) min(88vw, 440px), min(38vw, 520px)"
+             width="548" height="704" alt="Isaac Lamego, fundador da ZackLab" decoding="async">
+      </figure>
+      <div>
+        <p class="lead" style="color:var(--bone);font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.45;max-width:30ch" data-reveal="up">Transformo processos, dados e regras de negócio em sistemas que funcionam.</p>
+        <p class="lead" style="margin-top:1.4rem" data-reveal="up">A ZackLab une engenharia de software, gestão de processos e base jurídica para entregar sistemas que fazem sentido para quem usa e para quem decide. <span class="kj-inline" lang="ja">義</span> quer dizer justiça: contrato claro, preço justo e nenhum dado seu onde não deveria estar.</p>
+        <div class="timeline" data-reveal="stagger">
+          <div class="tl"><small>2024 – 2026</small><div><b>SkyVision Creative Studio</b><p>Infraestrutura de TI, lançamentos digitais internacionais, automações com IA e documentação de processos junto à liderança executiva.</p></div></div>
+          <div class="tl"><small>Formação</small><div><b>Análise e Desenvolvimento de Sistemas · IBMR</b><p>Software com Node.js, Next.js e React, complementado por Processos Gerenciais e qualidade.</p></div></div>
+          <div class="tl"><small>Próximo passo</small><div><b>MBA em Gestão Empresarial e Estratégia Competitiva</b><p>HSM University</p></div></div>
+        </div>
+        <div class="skills" data-reveal="stagger"><span class="tag">Auditoria de sistemas e riscos</span><span class="tag">Operações de TI</span><span class="tag">Coordenação de projetos</span><span class="tag">Business Agility</span><span class="tag">Decisão orientada a dados</span><span class="tag">Base jurídica em contratos</span><span class="tag">Inglês avançado</span></div>
+        <p style="margin-top:2.4rem" data-reveal="up"><a class="btn btn--solid" href="contato.html"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Agendar uma reunião</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight" style="padding-bottom:clamp(5rem,10vw,8rem)">
+    <div class="wrap">
+      <div class="stats" data-reveal="stagger" style="grid-template-columns:repeat(3,1fr)">
+        <div class="stat" style="grid-column:auto"><div class="stat__num lava-text"><span data-count="30">30</span><small>+</small></div><div class="stat__lbl"><span><b>Empresas atendidas</b>com apoio técnico e operacional</span></div></div>
+        <div class="stat" style="grid-column:auto"><div class="stat__num"><span data-count="6">6</span></div><div class="stat__lbl"><span><b>Países</b>100% remoto</span></div></div>
+        <div class="stat" style="grid-column:auto"><div class="stat__num"><span data-count="100">100</span><small>%</small></div><div class="stat__lbl"><span><b>Contratos formais</b>com nota fiscal e LGPD</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

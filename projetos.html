@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos — ZackLab</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Geist:wght@300;400;500;600&family=Noto+Serif+JP:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('zl-visited'))document.documentElement.classList.add('seen')}catch(e){}</script>
+</head>
+<body data-page="projetos">
+<div class="melt" id="melt" aria-hidden="true"></div>
+<div class="loader" id="loader" aria-hidden="true"><div class="loader__inner"><img class="loader__logo" src="assets/logo.svg" alt=""><div class="loader__count">0</div><div class="loader__bar"><i></i></div><div class="loader__note">Aquecendo o núcleo</div></div></div>
+
+<main>
+  <section class="page-hero">
+    <div class="page-hero__kanji kj-seal" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="kicker" data-reveal="up">Produtos</span>
+      <h1 class="display" data-reveal="split">O que estou construindo</h1>
+      <p class="lead" data-reveal="up">Softwares e ferramentas da ZackLab em desenvolvimento: Shu, Zenith, PulseTV, GothamOS e Sly.</p>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="wrap"><div class="live" data-live></div></div>
+  </section>
+
+  <section class="section" style="padding-top:2rem">
+    <div class="wrap proj-grid">
+      <article class="proj" id="shu">
+        <div class="proj__media" data-reveal="scale"><div class="browser"><div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">zackdartdev.github.io/heyshu</span></div><div class="browser__shot"><img src="assets/shots/heyshu.png" alt="Página da Shu Island, assistente de voz" loading="lazy"></div></div></div>
+        <div class="proj__body"><h2 class="h2" data-reveal="split">Shu Island</h2>
+          <div class="proj__meta" data-reveal="stagger"><span class="tag">Electron</span><span class="tag">Windows · Mac</span><span class="tag">Voz offline</span></div>
+          <p data-reveal="up">Uma assistente de voz gratuita que vive em um pequeno notch no topo da tela, para Windows e Mac. Roda Qwen3 e Whisper localmente, sem mandar sua voz para a nuvem.</p>
+          <a class="proj__link" href="https://zackdartdev.github.io/heyshu/" target="_blank" rel="noopener">Abrir o site <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+
+      <article class="proj" id="zenith">
+        <div class="proj__media" data-reveal="scale"><div class="zen" aria-hidden="true">
+          <div class="zen__phone"><span class="zen__island"></span>
+            <div class="zen__bar"><b>Zenith</b><span>Cap. 12 · PT-BR</span></div>
+            <div class="zen__page">
+              <div class="zen__panel zen__panel--a"><span class="zen__bubble zen__bubble--src">今日は来ないと思ってた</span></div>
+              <div class="zen__panel zen__panel--b"><span class="zen__bubble">Achei que você não viria hoje.</span></div>
+            </div>
+            <div class="zen__chip"><i></i>Traduzido no aparelho · offline</div>
+          </div></div></div>
+        <div class="proj__body"><h2 class="h2" data-reveal="split">Zenith</h2>
+          <div class="proj__meta" data-reveal="stagger"><span class="tag">Android nativo</span><span class="tag">ONNX · ML Kit</span><span class="tag">Em desenvolvimento</span></div>
+          <p data-reveal="up">Leitor de mangás, manhwas e webtoons que traduz as páginas para português e inglês. Detecta os balões, apaga o texto original e reescreve a tradução por cima da arte, tudo no próprio celular e sem internet.</p>
+          <p class="proj__note" data-reveal="up">Ainda sem página pública. Quer testar a versão beta? <a href="contato.html">Fale comigo</a>.</p></div>
+      </article>
+
+      <article class="proj" id="pulsetv">
+        <div class="proj__media" data-reveal="scale"><div class="browser"><div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">zackdartdev.github.io/pulsetv</span></div><div class="browser__shot"><img src="assets/shots/pulsetv.png" alt="Página do PulseTV com a prévia do app de streaming" loading="lazy"></div></div></div>
+        <div class="proj__body"><h2 class="h2" data-reveal="split">PulseTV</h2>
+          <div class="proj__meta" data-reveal="stagger"><span class="tag">Streaming</span><span class="tag">Supabase</span><span class="tag">Celular · TV · PC</span></div>
+          <p data-reveal="up">Um player pessoal que junta seus streamings favoritos, TV ao vivo e YouTube em um só lugar, com perfis separados para a família, no celular, na TV e no computador.</p>
+          <a class="proj__link" href="https://zackdartdev.github.io/pulsetv/" target="_blank" rel="noopener">Abrir o site <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+
+      <article class="proj" id="gothamos">
+        <div class="proj__media" data-reveal="scale"><div class="browser"><div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">gothamos-neural-studio.vercel.app</span></div><div class="browser__shot"><img src="assets/shots/gotham.png" alt="Página inicial do GothamOS" loading="lazy"></div></div></div>
+        <div class="proj__body"><h2 class="h2" data-reveal="split">GothamOS</h2>
+          <div class="proj__meta" data-reveal="stagger"><span class="tag">IA local</span><span class="tag">Next.js</span><span class="tag">Ollama</span></div>
+          <p data-reveal="up">Inteligência operacional universal. Agentes que ingerem ERPs e planilhas, filtram ruído, comparam cenários e entregam decisões, rodando dentro da sua rede.</p>
+          <a class="proj__link" href="https://gothamos-neural-studio.vercel.app" target="_blank" rel="noopener">Abrir o site <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+
+      <article class="proj" id="sly">
+        <div class="proj__media" data-reveal="scale"><div class="browser"><div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">zacklab.vercel.app/#sly</span></div><div class="browser__shot"><img src="assets/shots/sly.png" alt="Sly, hub de performance cognitiva, com o app aberto em um celular" loading="lazy"></div></div></div>
+        <div class="proj__body"><h2 class="h2" data-reveal="split">Sly</h2>
+          <div class="proj__meta" data-reveal="stagger"><span class="tag">PWA</span><span class="tag">Neurotecnologia</span><span class="tag">Em desenvolvimento</span></div>
+          <p data-reveal="up">Hub de performance cognitiva: neurobiologia, ritmo circadiano e tomada de decisão em microaulas organizadas em trilhas, no formato de um streaming.</p>
+          <a class="proj__link" href="https://zacklab.vercel.app/#sly" target="_blank" rel="noopener">Ver o Sly e entrar na lista <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="foot"></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
