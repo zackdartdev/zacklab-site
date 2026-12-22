@@ -15,7 +15,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory "."
 
 ## Published build
 
-`published/` holds the exact files served at [zacklab.vercel.app](https://zacklab.vercel.app), including the Terraform section. The pages in the repository root are the earlier multipage version.
+`published/` holds the exact files served at [zacklab.vercel.app](https://zacklab.vercel.app), including the Terraform Hub section. The pages in the repository root are the earlier multipage version.
 
 ```sh
 python -m http.server 8001 --bind 127.0.0.1 --directory "published"
