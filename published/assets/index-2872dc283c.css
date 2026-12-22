@@ -113,6 +113,20 @@ html[data-theme=light] .nav-pill{background:rgba(255,255,255,.82);-webkit-backdr
 .nav-links a{white-space:nowrap!important}
 .nav.is-pill{max-width:min(1120px,calc(100vw - 24px))!important}
 
+/* Cards */
+@media (width<=1020px){
+.acc-item.on{flex:none}
+.acc-item.on:after{background:linear-gradient(#0006 0%,#0000 22%,#000000b8 42%,#000000f2 58%,#000 100%)}
+.acc-body{left:24px;right:24px;bottom:26px}
+.acc-item:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.acc-plus{top:22px;z-index:3;transition:transform .4s var(--ease),background .3s}
+.acc-plus:before{content:"";position:absolute;inset:-7px}
+.acc-item.on .acc-plus{opacity:1;transform:rotate(45deg);background:#0006}
+.acc-top{right:72px;gap:10px}
+.acc-top span{white-space:nowrap;flex:none}
+.acc-top>span,.acc-top span.mono{background:#000000a6}
+.acc-top span.mono{display:block;flex:0 1 auto;min-width:0;line-height:28px;overflow:hidden;text-overflow:ellipsis}
+}
 /* Terraform */
 #zona-terraform{overflow-x:clip;padding-bottom:60px}
 .tfx-head{position:relative;z-index:2;text-align:center;max-width:780px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
