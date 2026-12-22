@@ -13,6 +13,14 @@ Run these commands from the repository root.
 python -m http.server 8000 --bind 127.0.0.1 --directory "."
 ```
 
+## Published build
+
+`published/` holds the exact files served at [zacklab.vercel.app](https://zacklab.vercel.app), including the Terraform section. The pages in the repository root are the earlier multipage version.
+
+```sh
+python -m http.server 8001 --bind 127.0.0.1 --directory "published"
+```
+
 ## Development notes
 
 Open the [local preview](http://127.0.0.1:8000/index.html). Follow the links to the contact page and return using browser history. Then open [projects](http://127.0.0.1:8000/projetos.html) in a new tab and verify that its images load independently.
