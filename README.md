@@ -15,11 +15,13 @@ python -m http.server 8000 --bind 127.0.0.1 --directory "."
 
 ## Published build
 
-`published/` holds the exact files served at [zacklab.vercel.app](https://zacklab.vercel.app), including the Terraform Hub section. The pages in the repository root are the earlier multipage version.
+`published/` holds the exact files served at [zacklab.vercel.app](https://zacklab.vercel.app), including the 3D lab, its axolotl mascot and the Terraform Hub section. The site is available in Portuguese (`/`), English (`/en/`), French (`/fr/`) and German (`/de/`). The pages in the repository root are the earlier multipage version.
 
 ```sh
 python -m http.server 8001 --bind 127.0.0.1 --directory "published"
 ```
+
+The version published before the 3D lab is kept under the tag [`backup-before-lab`](https://github.com/zackdartdev/zacklab-site/tree/backup-before-lab/published).
 
 ## Development notes
 
