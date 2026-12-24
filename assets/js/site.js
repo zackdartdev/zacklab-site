@@ -40,7 +40,7 @@
       <div><h4>Contato</h4><ul><li><a href="https://wa.me/5521990315582" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/analyst.zack/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://github.com/zackdartdev" target="_blank" rel="noopener">GitHub</a></li></ul></div>
     </div>
     <div class="foot__big" aria-hidden="true"><span>ZackLab</span><i class="kj"></i></div>
-    <div class="foot__bottom"><span>© 2026 ZackLab · Isaac Lamego</span><span>Contrato formal, emissão fiscal e LGPD desde a concepção</span></div>
+    <div class="foot__bottom"><span>© 2026 ZackLab · Isaac Lamego</span><span>Contrato formal, preço por escrito e LGPD desde a concepção</span></div>
   </div>`;
 
   /* ---------- logos: grandes empresas que já usam LLMs e automação de dados ---------- */
