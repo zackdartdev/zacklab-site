@@ -831,7 +831,7 @@ function BcSec(){
   return(0,Y.jsxs)("section",{className:"sec",id:"zona-becare",children:[
     ZlTopo(["BeCare Hub mostra onde o hospital ",{t:"está perdendo dinheiro.",c:"soft"}],"Ele lê os relatórios do Tasy, do 4Medic e de sistemas parecidos e aponta o que resolver primeiro. O banco oficial do hospital nunca é alterado."),
     (0,Y.jsxs)("div",{className:"wrap bcx",children:[
-      ZlSobe("70%",(0,Y.jsx)("img",{src:"/img/eco.webp",alt:"",width:440,height:560,loading:"lazy"}),"bcx-eco"),
+      ZlSobe("70%",(0,Y.jsx)("img",{src:"/img/echo.webp",alt:"",width:660,height:840,loading:"lazy"}),"bcx-echo"),
       (0,Y.jsxs)("div",{className:"bcx-card",children:[
         (0,Y.jsxs)("div",{className:"bcx-demo",children:[
           (0,Y.jsxs)("div",{children:[
